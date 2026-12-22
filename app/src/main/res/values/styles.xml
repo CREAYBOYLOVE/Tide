@@ -1,0 +1,17 @@
+<resources>
+    <style name="TideTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#5398FF</item>
+        <item name="android:colorControlActivated">#5398FF</item>
+        <item name="android:windowBackground">#070D20</item>
+        <item name="android:statusBarColor">#070D20</item>
+        <item name="android:navigationBarColor">#070D20</item>
+        <item name="android:colorPrimary">#173D98</item>
+        <item name="android:timePickerDialogTheme">@style/TideDialog</item>
+        <item name="android:alertDialogTheme">@style/TideDialog</item>
+    </style>
+    <style name="TideDialog" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#76B3FF</item>
+        <item name="android:colorControlActivated">#377DF4</item>
+        <item name="android:colorBackground">#101F42</item>
+    </style>
+</resources>

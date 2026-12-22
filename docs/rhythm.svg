@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="title">
+  <title id="title">潮息参考节奏：收紧一秒、保持三秒、放松一秒、休息五秒</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#41122b"/><stop offset=".52" stop-color="#0b1129"/><stop offset="1" stop-color="#0a275b"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#4655c2" stop-opacity=".62"/><stop offset="1" stop-color="#3853be" stop-opacity="0"/></radialGradient>
+    <linearGradient id="warm" x2=".6" y2="1"><stop stop-color="#ff3752" stop-opacity=".6"/><stop offset="1" stop-color="#224ee5" stop-opacity=".2"/></linearGradient>
+    <linearGradient id="cool" x2=".6" y2="1"><stop stop-color="#147aff" stop-opacity=".65"/><stop offset="1" stop-color="#bb4cce" stop-opacity=".17"/></linearGradient>
+    <path id="petal" d="M-26 17 C-55-20-37-74 0-74 C38-74 50-15 11 28 C-1 38-19 33-26 17Z"/>
+    <g id="flower" stroke-width="1.25">
+      <use xlink:href="#petal" transform="rotate(0)"/>
+      <use xlink:href="#petal" transform="rotate(45)"/>
+      <use xlink:href="#petal" transform="rotate(90)"/>
+      <use xlink:href="#petal" transform="rotate(135)"/>
+      <use xlink:href="#petal" transform="rotate(180)"/>
+      <use xlink:href="#petal" transform="rotate(225)"/>
+      <use xlink:href="#petal" transform="rotate(270)"/>
+      <use xlink:href="#petal" transform="rotate(315)"/>
+    </g>
+  </defs>
+  <rect width="1000" height="300" rx="25" fill="url(#bg)"/>
+  <path d="M249 118l8 7-8 7M491 118l8 7-8 7M733 118l8 7-8 7" stroke="#8faddb" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <g text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+    <g transform="translate(137 125)">
+      <circle r="92" fill="url(#halo)"/>
+      <circle r="88" fill="none" stroke="#769adb" stroke-opacity=".55" stroke-dasharray="1 6.68" stroke-width="3"/>
+      <circle r="80" fill="none" stroke="#466094" stroke-opacity=".45"/>
+      <circle r="80" fill="none" stroke="#ff4660" stroke-dasharray="110 504" stroke-linecap="round" stroke-width="3" transform="rotate(-90)"/>
+      <use xlink:href="#flower" transform="scale(0.84) rotate(0)" fill="url(#warm)" stroke="#ff657b"/>
+      <circle r="29" fill="#091733" stroke="#ff526e"/>
+      <text x="0" y="9" font-size="25" fill="#ffffff">1s</text>
+      <text x="0" y="137" font-size="30" font-weight="600" fill="#f5f9ff">收紧</text>
+    </g>
+    <g transform="translate(379 125)">
+      <circle r="92" fill="url(#halo)"/>
+      <circle r="88" fill="none" stroke="#769adb" stroke-opacity=".55" stroke-dasharray="1 6.68" stroke-width="3"/>
+      <circle r="80" fill="none" stroke="#466094" stroke-opacity=".45"/>
+      <circle r="80" fill="none" stroke="#ff4660" stroke-dasharray="222 504" stroke-linecap="round" stroke-width="3" transform="rotate(-90)"/>
+      <use xlink:href="#flower" transform="scale(0.68) rotate(11)" fill="url(#warm)" stroke="#ff657b"/>
+      <circle r="29" fill="#091733" stroke="#ff526e"/>
+      <text x="0" y="9" font-size="25" fill="#ffffff">3s</text>
+      <text x="0" y="137" font-size="30" font-weight="600" fill="#f5f9ff">保持</text>
+    </g>
+    <g transform="translate(621 125)">
+      <circle r="92" fill="url(#halo)"/>
+      <circle r="88" fill="none" stroke="#769adb" stroke-opacity=".55" stroke-dasharray="1 6.68" stroke-width="3"/>
+      <circle r="80" fill="none" stroke="#466094" stroke-opacity=".45"/>
+      <circle r="80" fill="none" stroke="#56abff" stroke-dasharray="330 504" stroke-linecap="round" stroke-width="3" transform="rotate(-90)"/>
+      <use xlink:href="#flower" transform="scale(0.89) rotate(22)" fill="url(#cool)" stroke="#66bcff"/>
+      <circle r="29" fill="#091733" stroke="#4c93ff"/>
+      <text x="0" y="9" font-size="25" fill="#ffffff">1s</text>
+      <text x="0" y="137" font-size="30" font-weight="600" fill="#f5f9ff">放松</text>
+    </g>
+    <g transform="translate(863 125)">
+      <circle r="92" fill="url(#halo)"/>
+      <circle r="88" fill="none" stroke="#769adb" stroke-opacity=".55" stroke-dasharray="1 6.68" stroke-width="3"/>
+      <circle r="80" fill="none" stroke="#466094" stroke-opacity=".45"/>
+      <circle r="80" fill="none" stroke="#56abff" stroke-dasharray="485 504" stroke-linecap="round" stroke-width="3" transform="rotate(-90)"/>
+      <use xlink:href="#flower" transform="scale(1) rotate(33)" fill="url(#cool)" stroke="#66bcff"/>
+      <circle r="29" fill="#091733" stroke="#4c93ff"/>
+      <text x="0" y="9" font-size="25" fill="#ffffff">5s</text>
+      <text x="0" y="137" font-size="30" font-weight="600" fill="#f5f9ff">休息</text>
+    </g>
+  </g>
+</svg>
